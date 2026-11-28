@@ -1,0 +1,62 @@
+{
+ "date": "2026-11-27",
+ "status": "normal",
+ "reasons": [],
+ "rates": {
+  "rate_candidates": {
+   "value": 186.83,
+   "baseline_median": 179.14499999999998,
+   "z": 0.4
+  },
+  "rate_stories": {
+   "value": 28.9,
+   "baseline_median": 20.715,
+   "z": 1.9
+  },
+  "rate_evictions": {
+   "value": 11.76,
+   "baseline_median": 7.23,
+   "z": 2.2
+  }
+ },
+ "measures": {
+  "date": "2026-11-27",
+  "candidates": 556,
+  "stories": 86,
+  "eviction_stories": 35,
+  "gkg_articles": 297604,
+  "rate_candidates": 186.83,
+  "rate_stories": 28.9,
+  "rate_evictions": 11.76,
+  "top_source": "globo.com",
+  "top_source_candidates": 9,
+  "top_source_share": 0.016,
+  "top_title": "senior bc conservative staffer sued for defamation by ex langley township mayor",
+  "top_title_records": 20,
+  "max_stories_per_title": 1,
+  "top_place": "Kathmandu, Bagmati, Nepal",
+  "top_place_stories": 4,
+  "sources_of_kept": 85,
+  "effective_sources_of_kept": 60.4,
+  "languages_of_kept": 13,
+  "countries_of_kept": 26,
+  "files_missing_share": 0.0,
+  "unclassified_share": 0.005
+ },
+ "baseline_days": [
+  "2026-11-13",
+  "2026-11-14",
+  "2026-11-15",
+  "2026-11-16",
+  "2026-11-17",
+  "2026-11-18",
+  "2026-11-19",
+  "2026-11-20",
+  "2026-11-21",
+  "2026-11-22",
+  "2026-11-23",
+  "2026-11-24",
+  "2026-11-25",
+  "2026-11-26"
+ ]
+}
