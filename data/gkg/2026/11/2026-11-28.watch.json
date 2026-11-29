@@ -1,0 +1,62 @@
+{
+ "date": "2026-11-28",
+ "status": "normal",
+ "reasons": [],
+ "rates": {
+  "rate_candidates": {
+   "value": 194.43,
+   "baseline_median": 181.475,
+   "z": 0.7
+  },
+  "rate_stories": {
+   "value": 28.48,
+   "baseline_median": 21.055,
+   "z": 1.7
+  },
+  "rate_evictions": {
+   "value": 8.35,
+   "baseline_median": 7.23,
+   "z": 0.5
+  }
+ },
+ "measures": {
+  "date": "2026-11-28",
+  "candidates": 396,
+  "stories": 58,
+  "eviction_stories": 17,
+  "gkg_articles": 203676,
+  "rate_candidates": 194.43,
+  "rate_stories": 28.48,
+  "rate_evictions": 8.35,
+  "top_source": "joburg.org.za",
+  "top_source_candidates": 13,
+  "top_source_share": 0.033,
+  "top_title": "pm do rio ocupa comunidades de jacarepagua por tempo indeterminado",
+  "top_title_records": 5,
+  "max_stories_per_title": 1,
+  "top_place": "Dharavi, Mumbai, India",
+  "top_place_stories": 8,
+  "sources_of_kept": 62,
+  "effective_sources_of_kept": 49.9,
+  "languages_of_kept": 15,
+  "countries_of_kept": 20,
+  "files_missing_share": 0.0,
+  "unclassified_share": 0.013
+ },
+ "baseline_days": [
+  "2026-11-14",
+  "2026-11-15",
+  "2026-11-16",
+  "2026-11-17",
+  "2026-11-18",
+  "2026-11-19",
+  "2026-11-20",
+  "2026-11-21",
+  "2026-11-22",
+  "2026-11-23",
+  "2026-11-24",
+  "2026-11-25",
+  "2026-11-26",
+  "2026-11-27"
+ ]
+}
