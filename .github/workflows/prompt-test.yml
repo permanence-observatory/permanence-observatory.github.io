@@ -1,4 +1,4 @@
-# Prompt test (prototype/prompt_test.py): production instructions against a candidate that
+# Prompt test (prototype/prompt_test.py): production instructions against a candidate (c1, c2, c3) that
 # separates ordinary evictions from removals in informal settlements, on the reviewed stories
 # and on eviction stories from the history. Manual only; commits nothing. The result is kept
 # as a run artifact.
@@ -11,11 +11,15 @@ on:
         description: 'Ollama model'
         required: false
         default: 'qwen2.5:7b'
+      candidate:
+        description: 'Candidate instructions (CANDIDATES in prompt_test.py)'
+        required: false
+        default: 'c3'
 
 jobs:
   prompt-test:
     runs-on: ubuntu-latest
-    timeout-minutes: 340
+    timeout-minutes: 360
     permissions:
       contents: read
     steps:
@@ -43,7 +47,7 @@ jobs:
 
       - name: Run both prompts
         run: |
-          python prototype/prompt_test.py --out result --model "${{ github.event.inputs.model }}"
+          python prototype/prompt_test.py --out result --model "${{ github.event.inputs.model }}" --candidate "${{ github.event.inputs.candidate }}"
           ollama ps
 
       - uses: actions/upload-artifact@v4

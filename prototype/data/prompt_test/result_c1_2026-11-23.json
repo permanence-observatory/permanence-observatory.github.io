@@ -1,0 +1,110 @@
+{
+  "model": "qwen2.5:7b",
+  "base_prompt": "2026-11-11.1",
+  "candidate_prompt": "2026-11-23.c1",
+  "run_at": "2026-11-23T13:05:05Z",
+  "sets": {
+    "reviewed": {
+      "items": 77,
+      "seconds": {
+        "base": 2001,
+        "candidate": 2044
+      },
+      "tokens": {
+        "base": {
+          "prompt_tokens": 19048,
+          "completion_tokens": 4720,
+          "total_tokens": 23768
+        },
+        "candidate": {
+          "prompt_tokens": 20984,
+          "completion_tokens": 4797,
+          "total_tokens": 25781
+        }
+      },
+      "unanswered": {
+        "base": 0,
+        "candidate": 0
+      },
+      "base": {
+        "items": 77,
+        "relevance_exact_agreement": 0.74,
+        "kept_precision": 0.655,
+        "kept_recall": 0.826,
+        "kept": 29,
+        "human_yes": 23,
+        "removal_precision": 0.2,
+        "removal_recall": 0.5,
+        "removal_predicted": 5,
+        "removal_human": 2,
+        "confusion_human_to_model": {
+          "no->no": 38,
+          "no->yes": 4,
+          "uncertain->no": 6,
+          "uncertain->yes": 6,
+          "yes->no": 4,
+          "yes->yes": 19
+        }
+      },
+      "candidate": {
+        "items": 77,
+        "relevance_exact_agreement": 0.753,
+        "kept_precision": 0.679,
+        "kept_recall": 0.826,
+        "kept": 28,
+        "human_yes": 23,
+        "removal_precision": 0.25,
+        "removal_recall": 0.5,
+        "removal_predicted": 4,
+        "removal_human": 2,
+        "confusion_human_to_model": {
+          "no->no": 39,
+          "no->yes": 3,
+          "uncertain->no": 6,
+          "uncertain->yes": 6,
+          "yes->no": 4,
+          "yes->yes": 19
+        }
+      },
+      "only_base_right": 1,
+      "only_candidate_right": 2
+    },
+    "targeted": {
+      "items": 161,
+      "seconds": {
+        "base": 5097,
+        "candidate": 4674
+      },
+      "tokens": {
+        "base": {
+          "prompt_tokens": 39950,
+          "completion_tokens": 12625,
+          "total_tokens": 52575
+        },
+        "candidate": {
+          "prompt_tokens": 43943,
+          "completion_tokens": 11231,
+          "total_tokens": 55174
+        }
+      },
+      "unanswered": {
+        "base": 0,
+        "candidate": 1
+      },
+      "north": {
+        "items": 101,
+        "removal_base": 60,
+        "removal_candidate": 30,
+        "relevant_base": 66,
+        "relevant_candidate": 32
+      },
+      "south": {
+        "items": 60,
+        "removal_base": 42,
+        "removal_candidate": 26,
+        "relevant_base": 45,
+        "relevant_candidate": 32
+      }
+    }
+  }
+}
