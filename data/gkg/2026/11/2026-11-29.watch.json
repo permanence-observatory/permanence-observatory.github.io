@@ -1,0 +1,62 @@
+{
+ "date": "2026-11-29",
+ "status": "normal",
+ "reasons": [],
+ "rates": {
+  "rate_candidates": {
+   "value": 192.23,
+   "baseline_median": 184.095,
+   "z": 0.6
+  },
+  "rate_stories": {
+   "value": 22.4,
+   "baseline_median": 21.515,
+   "z": 0.2
+  },
+  "rate_evictions": {
+   "value": 6.77,
+   "baseline_median": 7.505000000000001,
+   "z": -0.3
+  }
+ },
+ "measures": {
+  "date": "2026-11-29",
+  "candidates": 369,
+  "stories": 43,
+  "eviction_stories": 13,
+  "gkg_articles": 191958,
+  "rate_candidates": 192.23,
+  "rate_stories": 22.4,
+  "rate_evictions": 6.77,
+  "top_source": "globo.com",
+  "top_source_candidates": 17,
+  "top_source_share": 0.046,
+  "top_title": "former state minister of bangladesh swapan bhattacharjee arrested over alleged financing of subversive activities",
+  "top_title_records": 11,
+  "max_stories_per_title": 1,
+  "top_place": "Puerto Penasco, Sonora, Mexico",
+  "top_place_stories": 2,
+  "sources_of_kept": 42,
+  "effective_sources_of_kept": 34.8,
+  "languages_of_kept": 10,
+  "countries_of_kept": 20,
+  "files_missing_share": 0.0,
+  "unclassified_share": 0.011
+ },
+ "baseline_days": [
+  "2026-11-15",
+  "2026-11-16",
+  "2026-11-17",
+  "2026-11-18",
+  "2026-11-19",
+  "2026-11-20",
+  "2026-11-21",
+  "2026-11-22",
+  "2026-11-23",
+  "2026-11-24",
+  "2026-11-25",
+  "2026-11-26",
+  "2026-11-27",
+  "2026-11-28"
+ ]
+}
