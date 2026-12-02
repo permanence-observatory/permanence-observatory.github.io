@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-01",
+ "status": "normal",
+ "reasons": [],
+ "rates": {
+  "rate_candidates": {
+   "value": 186.43,
+   "baseline_median": 186.63,
+   "z": -0.0
+  },
+  "rate_stories": {
+   "value": 22.19,
+   "baseline_median": 22.155,
+   "z": 0.0
+  },
+  "rate_evictions": {
+   "value": 7.49,
+   "baseline_median": 7.505000000000001,
+   "z": -0.0
+  }
+ },
+ "measures": {
+  "date": "2026-12-01",
+  "candidates": 647,
+  "stories": 77,
+  "eviction_stories": 26,
+  "gkg_articles": 347053,
+  "rate_candidates": 186.43,
+  "rate_stories": 22.19,
+  "rate_evictions": 7.49,
+  "top_source": "globo.com",
+  "top_source_candidates": 21,
+  "top_source_share": 0.032,
+  "top_title": "uk actor michael caine dies at the age of 93",
+  "top_title_records": 37,
+  "max_stories_per_title": 1,
+  "top_place": "quilombolas communities, Brazil",
+  "top_place_stories": 1,
+  "sources_of_kept": 88,
+  "effective_sources_of_kept": 53.3,
+  "languages_of_kept": 13,
+  "countries_of_kept": 26,
+  "files_missing_share": 0.0,
+  "unclassified_share": 0.0
+ },
+ "baseline_days": [
+  "2026-11-16",
+  "2026-11-17",
+  "2026-11-18",
+  "2026-11-19",
+  "2026-11-20",
+  "2026-11-21",
+  "2026-11-22",
+  "2026-11-23",
+  "2026-11-24",
+  "2026-11-25",
+  "2026-11-26",
+  "2026-11-27",
+  "2026-11-28",
+  "2026-11-29"
+ ]
+}
