@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-02",
+ "status": "normal",
+ "reasons": [],
+ "rates": {
+  "rate_candidates": {
+   "value": 186.37,
+   "baseline_median": 186.43,
+   "z": -0.0
+  },
+  "rate_stories": {
+   "value": 18.06,
+   "baseline_median": 22.295,
+   "z": -2.0
+  },
+  "rate_evictions": {
+   "value": 4.01,
+   "baseline_median": 7.635,
+   "z": -1.9
+  }
+ },
+ "measures": {
+  "date": "2026-12-02",
+  "candidates": 650,
+  "stories": 63,
+  "eviction_stories": 14,
+  "gkg_articles": 348763,
+  "rate_candidates": 186.37,
+  "rate_stories": 18.06,
+  "rate_evictions": 4.01,
+  "top_source": "globo.com",
+  "top_source_candidates": 11,
+  "top_source_share": 0.017,
+  "top_title": "new jersey man kills 2 children officer before dying in shootout with police prosecutor",
+  "top_title_records": 46,
+  "max_stories_per_title": 1,
+  "top_place": "Argentina",
+  "top_place_stories": 2,
+  "sources_of_kept": 67,
+  "effective_sources_of_kept": 58.7,
+  "languages_of_kept": 11,
+  "countries_of_kept": 22,
+  "files_missing_share": 0.0,
+  "unclassified_share": 0.0
+ },
+ "baseline_days": [
+  "2026-11-17",
+  "2026-11-18",
+  "2026-11-19",
+  "2026-11-20",
+  "2026-11-21",
+  "2026-11-22",
+  "2026-11-23",
+  "2026-11-24",
+  "2026-11-25",
+  "2026-11-26",
+  "2026-11-27",
+  "2026-11-28",
+  "2026-11-29",
+  "2026-12-01"
+ ]
+}
