@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-04",
+ "status": "normal",
+ "reasons": [],
+ "rates": {
+  "rate_candidates": {
+   "value": 181.49,
+   "baseline_median": 183.78,
+   "z": -0.2
+  },
+  "rate_stories": {
+   "value": 21.58,
+   "baseline_median": 21.515,
+   "z": 0.0
+  },
+  "rate_evictions": {
+   "value": 11.55,
+   "baseline_median": 7.36,
+   "z": 1.7
+  }
+ },
+ "measures": {
+  "date": "2026-12-04",
+  "candidates": 597,
+  "stories": 71,
+  "eviction_stories": 38,
+  "gkg_articles": 328952,
+  "rate_candidates": 181.49,
+  "rate_stories": 21.58,
+  "rate_evictions": 11.55,
+  "top_source": "pulzo.com",
+  "top_source_candidates": 11,
+  "top_source_share": 0.018,
+  "top_title": "son recalls years of abuse after remains of 4 women found at father s former home",
+  "top_title_records": 25,
+  "max_stories_per_title": 1,
+  "top_place": "Dharavi, Mumbai, India",
+  "top_place_stories": 5,
+  "sources_of_kept": 80,
+  "effective_sources_of_kept": 62.4,
+  "languages_of_kept": 14,
+  "countries_of_kept": 24,
+  "files_missing_share": 0.0,
+  "unclassified_share": 0.0
+ },
+ "baseline_days": [
+  "2026-11-19",
+  "2026-11-20",
+  "2026-11-21",
+  "2026-11-22",
+  "2026-11-23",
+  "2026-11-24",
+  "2026-11-25",
+  "2026-11-26",
+  "2026-11-27",
+  "2026-11-28",
+  "2026-11-29",
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03"
+ ]
+}
