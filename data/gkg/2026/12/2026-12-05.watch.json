@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-05",
+ "status": "normal",
+ "reasons": [],
+ "rates": {
+  "rate_candidates": {
+   "value": 182.88,
+   "baseline_median": 183.93,
+   "z": -0.1
+  },
+  "rate_stories": {
+   "value": 25.37,
+   "baseline_median": 21.744999999999997,
+   "z": 1.6
+  },
+  "rate_evictions": {
+   "value": 7.66,
+   "baseline_median": 7.36,
+   "z": 0.1
+  }
+ },
+ "measures": {
+  "date": "2026-12-05",
+  "candidates": 382,
+  "stories": 53,
+  "eviction_stories": 16,
+  "gkg_articles": 208878,
+  "rate_candidates": 182.88,
+  "rate_stories": 25.37,
+  "rate_evictions": 7.66,
+  "top_source": "globo.com",
+  "top_source_candidates": 9,
+  "top_source_share": 0.024,
+  "top_title": "one dead in overnight upper moreland township shooting",
+  "top_title_records": 4,
+  "max_stories_per_title": 1,
+  "top_place": "Istanbul, Turkey",
+  "top_place_stories": 2,
+  "sources_of_kept": 63,
+  "effective_sources_of_kept": 54.8,
+  "languages_of_kept": 10,
+  "countries_of_kept": 24,
+  "files_missing_share": 0.0,
+  "unclassified_share": 0.013
+ },
+ "baseline_days": [
+  "2026-11-20",
+  "2026-11-21",
+  "2026-11-22",
+  "2026-11-23",
+  "2026-11-24",
+  "2026-11-25",
+  "2026-11-26",
+  "2026-11-27",
+  "2026-11-28",
+  "2026-11-29",
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04"
+ ]
+}
