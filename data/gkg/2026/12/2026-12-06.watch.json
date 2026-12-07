@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-06",
+ "status": "normal",
+ "reasons": [],
+ "rates": {
+  "rate_candidates": {
+   "value": 147.26,
+   "baseline_median": 182.185,
+   "z": -2.3
+  },
+  "rate_stories": {
+   "value": 24.9,
+   "baseline_median": 22.05,
+   "z": 1.4
+  },
+  "rate_evictions": {
+   "value": 4.77,
+   "baseline_median": 7.575,
+   "z": -1.0
+  }
+ },
+ "measures": {
+  "date": "2026-12-06",
+  "candidates": 278,
+  "stories": 47,
+  "eviction_stories": 9,
+  "gkg_articles": 188778,
+  "rate_candidates": 147.26,
+  "rate_stories": 24.9,
+  "rate_evictions": 4.77,
+  "top_source": "globo.com",
+  "top_source_candidates": 11,
+  "top_source_share": 0.04,
+  "top_title": "autoridades llaman la atencion tras fuerte incendio en bogota",
+  "top_title_records": 2,
+  "max_stories_per_title": 1,
+  "top_place": "Dharavi, Mumbai, India",
+  "top_place_stories": 2,
+  "sources_of_kept": 43,
+  "effective_sources_of_kept": 34.7,
+  "languages_of_kept": 9,
+  "countries_of_kept": 22,
+  "files_missing_share": 0.0,
+  "unclassified_share": 0.0
+ },
+ "baseline_days": [
+  "2026-11-21",
+  "2026-11-22",
+  "2026-11-23",
+  "2026-11-24",
+  "2026-11-25",
+  "2026-11-26",
+  "2026-11-27",
+  "2026-11-28",
+  "2026-11-29",
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-05"
+ ]
+}
