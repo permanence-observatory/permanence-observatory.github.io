@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-07",
+ "status": "normal",
+ "reasons": [],
+ "rates": {
+  "rate_candidates": {
+   "value": 151.05,
+   "baseline_median": 182.185,
+   "z": -1.9
+  },
+  "rate_stories": {
+   "value": 19.66,
+   "baseline_median": 22.295,
+   "z": -0.9
+  },
+  "rate_evictions": {
+   "value": 5.9,
+   "baseline_median": 7.575,
+   "z": -0.6
+  }
+ },
+ "measures": {
+  "date": "2026-12-07",
+  "candidates": 461,
+  "stories": 60,
+  "eviction_stories": 18,
+  "gkg_articles": 305206,
+  "rate_candidates": 151.05,
+  "rate_stories": 19.66,
+  "rate_evictions": 5.9,
+  "top_source": "globo.com",
+  "top_source_candidates": 19,
+  "top_source_share": 0.041,
+  "top_title": "bada bing pizzeria brings ny style pizza to grand blanc township",
+  "top_title_records": 3,
+  "max_stories_per_title": 1,
+  "top_place": "Cidade Mirabal, Nezahualcóyotl, Mexico",
+  "top_place_stories": 1,
+  "sources_of_kept": 60,
+  "effective_sources_of_kept": 33.0,
+  "languages_of_kept": 10,
+  "countries_of_kept": 20,
+  "files_missing_share": 0.0,
+  "unclassified_share": 0.0
+ },
+ "baseline_days": [
+  "2026-11-22",
+  "2026-11-23",
+  "2026-11-24",
+  "2026-11-25",
+  "2026-11-26",
+  "2026-11-27",
+  "2026-11-28",
+  "2026-11-29",
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-05",
+  "2026-12-06"
+ ]
+}
