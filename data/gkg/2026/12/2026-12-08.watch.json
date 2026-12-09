@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-08",
+ "status": "normal",
+ "reasons": [],
+ "rates": {
+  "rate_candidates": {
+   "value": 157.33,
+   "baseline_median": 182.185,
+   "z": -1.5
+  },
+  "rate_stories": {
+   "value": 17.89,
+   "baseline_median": 22.295,
+   "z": -1.4
+  },
+  "rate_evictions": {
+   "value": 5.86,
+   "baseline_median": 7.575,
+   "z": -0.7
+  }
+ },
+ "measures": {
+  "date": "2026-12-08",
+  "candidates": 510,
+  "stories": 58,
+  "eviction_stories": 19,
+  "gkg_articles": 324152,
+  "rate_candidates": 157.33,
+  "rate_stories": 17.89,
+  "rate_evictions": 5.86,
+  "top_source": "globo.com",
+  "top_source_candidates": 18,
+  "top_source_share": 0.035,
+  "top_title": "upper moreland township weekend shooting victim identified",
+  "top_title_records": 4,
+  "max_stories_per_title": 1,
+  "top_place": "Brazil",
+  "top_place_stories": 2,
+  "sources_of_kept": 65,
+  "effective_sources_of_kept": 44.0,
+  "languages_of_kept": 9,
+  "countries_of_kept": 24,
+  "files_missing_share": 0.0,
+  "unclassified_share": 0.0
+ },
+ "baseline_days": [
+  "2026-11-23",
+  "2026-11-24",
+  "2026-11-25",
+  "2026-11-26",
+  "2026-11-27",
+  "2026-11-28",
+  "2026-11-29",
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-05",
+  "2026-12-06",
+  "2026-12-07"
+ ]
+}
