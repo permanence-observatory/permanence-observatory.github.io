@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-09",
+ "status": "normal",
+ "reasons": [],
+ "rates": {
+  "rate_candidates": {
+   "value": 159.34,
+   "baseline_median": 174.055,
+   "z": -0.8
+  },
+  "rate_stories": {
+   "value": 22.09,
+   "baseline_median": 22.05,
+   "z": 0.0
+  },
+  "rate_evictions": {
+   "value": 7.36,
+   "baseline_median": 7.36,
+   "z": 0.0
+  }
+ },
+ "measures": {
+  "date": "2026-12-09",
+  "candidates": 541,
+  "stories": 75,
+  "eviction_stories": 25,
+  "gkg_articles": 339531,
+  "rate_candidates": 159.34,
+  "rate_stories": 22.09,
+  "rate_evictions": 7.36,
+  "top_source": "globo.com",
+  "top_source_candidates": 16,
+  "top_source_share": 0.03,
+  "top_title": "el frio de hasta 6oc y la niebla ponen este miercoles en aviso a 7 comunidades y el oleaje a canarias",
+  "top_title_records": 4,
+  "max_stories_per_title": 1,
+  "top_place": "Dharavi, Maharashtra, India",
+  "top_place_stories": 3,
+  "sources_of_kept": 75,
+  "effective_sources_of_kept": 64.4,
+  "languages_of_kept": 10,
+  "countries_of_kept": 24,
+  "files_missing_share": 0.0,
+  "unclassified_share": 0.006
+ },
+ "baseline_days": [
+  "2026-11-24",
+  "2026-11-25",
+  "2026-11-26",
+  "2026-11-27",
+  "2026-11-28",
+  "2026-11-29",
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-05",
+  "2026-12-06",
+  "2026-12-07",
+  "2026-12-08"
+ ]
+}
