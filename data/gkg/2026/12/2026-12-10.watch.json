@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-10",
+ "status": "normal",
+ "reasons": [],
+ "rates": {
+  "rate_candidates": {
+   "value": 146.07,
+   "baseline_median": 174.055,
+   "z": -1.5
+  },
+  "rate_stories": {
+   "value": 18.37,
+   "baseline_median": 22.14,
+   "z": -1.3
+  },
+  "rate_evictions": {
+   "value": 7.29,
+   "baseline_median": 7.425000000000001,
+   "z": -0.1
+  }
+ },
+ "measures": {
+  "date": "2026-12-10",
+  "candidates": 501,
+  "stories": 63,
+  "eviction_stories": 25,
+  "gkg_articles": 342979,
+  "rate_candidates": 146.07,
+  "rate_stories": 18.37,
+  "rate_evictions": 7.29,
+  "top_source": "globo.com",
+  "top_source_candidates": 21,
+  "top_source_share": 0.042,
+  "top_title": "mega public housing demolition can proceed high court",
+  "top_title_records": 4,
+  "max_stories_per_title": 1,
+  "top_place": "Brazil",
+  "top_place_stories": 2,
+  "sources_of_kept": 68,
+  "effective_sources_of_kept": 59.3,
+  "languages_of_kept": 10,
+  "countries_of_kept": 20,
+  "files_missing_share": 0.0,
+  "unclassified_share": 0.0
+ },
+ "baseline_days": [
+  "2026-11-25",
+  "2026-11-26",
+  "2026-11-27",
+  "2026-11-28",
+  "2026-11-29",
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-05",
+  "2026-12-06",
+  "2026-12-07",
+  "2026-12-08",
+  "2026-12-09"
+ ]
+}
