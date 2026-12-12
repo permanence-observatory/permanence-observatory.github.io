@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-11",
+ "status": "normal",
+ "reasons": [],
+ "rates": {
+  "rate_candidates": {
+   "value": 158.12,
+   "baseline_median": 174.055,
+   "z": -0.8
+  },
+  "rate_stories": {
+   "value": 18.53,
+   "baseline_median": 22.14,
+   "z": -0.9
+  },
+  "rate_evictions": {
+   "value": 6.18,
+   "baseline_median": 7.325,
+   "z": -0.6
+  }
+ },
+ "measures": {
+  "date": "2026-12-11",
+  "candidates": 512,
+  "stories": 60,
+  "eviction_stories": 20,
+  "gkg_articles": 323797,
+  "rate_candidates": 158.12,
+  "rate_stories": 18.53,
+  "rate_evictions": 6.18,
+  "top_source": "globo.com",
+  "top_source_candidates": 10,
+  "top_source_share": 0.02,
+  "top_title": "attacco russo su periferia di kiev due morti e sei feriti",
+  "top_title_records": 5,
+  "max_stories_per_title": 1,
+  "top_place": "Basti, Uttar Pradesh, India",
+  "top_place_stories": 2,
+  "sources_of_kept": 62,
+  "effective_sources_of_kept": 51.7,
+  "languages_of_kept": 14,
+  "countries_of_kept": 23,
+  "files_missing_share": 0.0,
+  "unclassified_share": 0.0
+ },
+ "baseline_days": [
+  "2026-11-26",
+  "2026-11-27",
+  "2026-11-28",
+  "2026-11-29",
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-05",
+  "2026-12-06",
+  "2026-12-07",
+  "2026-12-08",
+  "2026-12-09",
+  "2026-12-10"
+ ]
+}
