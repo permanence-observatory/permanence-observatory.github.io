@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-12",
+ "status": "normal",
+ "reasons": [],
+ "rates": {
+  "rate_candidates": {
+   "value": 164.55,
+   "baseline_median": 174.055,
+   "z": -0.4
+  },
+  "rate_stories": {
+   "value": 17.27,
+   "baseline_median": 21.835,
+   "z": -1.0
+  },
+  "rate_evictions": {
+   "value": 4.8,
+   "baseline_median": 7.325,
+   "z": -1.3
+  }
+ },
+ "measures": {
+  "date": "2026-12-12",
+  "candidates": 343,
+  "stories": 36,
+  "eviction_stories": 10,
+  "gkg_articles": 208453,
+  "rate_candidates": 164.55,
+  "rate_stories": 17.27,
+  "rate_evictions": 4.8,
+  "top_source": "globo.com",
+  "top_source_candidates": 8,
+  "top_source_share": 0.023,
+  "top_title": "e bike and car collide in watab township rider hurt",
+  "top_title_records": 5,
+  "max_stories_per_title": 1,
+  "top_place": "comunidades de BH, Brazil",
+  "top_place_stories": 1,
+  "sources_of_kept": 39,
+  "effective_sources_of_kept": 35.5,
+  "languages_of_kept": 5,
+  "countries_of_kept": 13,
+  "files_missing_share": 0.0,
+  "unclassified_share": 0.009
+ },
+ "baseline_days": [
+  "2026-11-27",
+  "2026-11-28",
+  "2026-11-29",
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-05",
+  "2026-12-06",
+  "2026-12-07",
+  "2026-12-08",
+  "2026-12-09",
+  "2026-12-10",
+  "2026-12-11"
+ ]
+}
