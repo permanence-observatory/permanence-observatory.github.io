@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-14",
+ "status": "normal",
+ "reasons": [],
+ "rates": {
+  "rate_candidates": {
+   "value": 153.56,
+   "baseline_median": 165.585,
+   "z": -0.5
+  },
+  "rate_stories": {
+   "value": 16.85,
+   "baseline_median": 21.17,
+   "z": -1.1
+  },
+  "rate_evictions": {
+   "value": 5.18,
+   "baseline_median": 7.029999999999999,
+   "z": -1.1
+  }
+ },
+ "measures": {
+  "date": "2026-12-14",
+  "candidates": 474,
+  "stories": 52,
+  "eviction_stories": 16,
+  "gkg_articles": 308665,
+  "rate_candidates": 153.56,
+  "rate_stories": 16.85,
+  "rate_evictions": 5.18,
+  "top_source": "globo.com",
+  "top_source_candidates": 15,
+  "top_source_share": 0.032,
+  "top_title": "bangladesh honours intellectuals martyred in 1971 liberation war against pak",
+  "top_title_records": 6,
+  "max_stories_per_title": 1,
+  "top_place": "Espriella, NariñO, Colombia",
+  "top_place_stories": 2,
+  "sources_of_kept": 52,
+  "effective_sources_of_kept": 42.7,
+  "languages_of_kept": 11,
+  "countries_of_kept": 21,
+  "files_missing_share": 0.0,
+  "unclassified_share": 0.0
+ },
+ "baseline_days": [
+  "2026-11-28",
+  "2026-11-29",
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-05",
+  "2026-12-06",
+  "2026-12-07",
+  "2026-12-08",
+  "2026-12-09",
+  "2026-12-10",
+  "2026-12-11",
+  "2026-12-12"
+ ]
+}
