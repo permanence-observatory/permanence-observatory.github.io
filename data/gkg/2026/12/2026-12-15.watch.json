@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-15",
+ "status": "normal",
+ "reasons": [],
+ "rates": {
+  "rate_candidates": {
+   "value": 151.05,
+   "baseline_median": 161.945,
+   "z": -0.6
+  },
+  "rate_stories": {
+   "value": 12.81,
+   "baseline_median": 20.21,
+   "z": -2.4
+  },
+  "rate_evictions": {
+   "value": 4.47,
+   "baseline_median": 6.475,
+   "z": -1.2
+  }
+ },
+ "measures": {
+  "date": "2026-12-15",
+  "candidates": 507,
+  "stories": 43,
+  "eviction_stories": 15,
+  "gkg_articles": 335652,
+  "rate_candidates": 151.05,
+  "rate_stories": 12.81,
+  "rate_evictions": 4.47,
+  "top_source": "globo.com",
+  "top_source_candidates": 11,
+  "top_source_share": 0.022,
+  "top_title": "governo quer industrializar obras do minha casa minha vida",
+  "top_title_records": 4,
+  "max_stories_per_title": 1,
+  "top_place": "Brazil",
+  "top_place_stories": 2,
+  "sources_of_kept": 50,
+  "effective_sources_of_kept": 44.8,
+  "languages_of_kept": 9,
+  "countries_of_kept": 17,
+  "files_missing_share": 0.0,
+  "unclassified_share": 0.0
+ },
+ "baseline_days": [
+  "2026-11-29",
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-05",
+  "2026-12-06",
+  "2026-12-07",
+  "2026-12-08",
+  "2026-12-09",
+  "2026-12-10",
+  "2026-12-11",
+  "2026-12-12",
+  "2026-12-14"
+ ]
+}
