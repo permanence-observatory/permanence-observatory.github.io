@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-16",
+ "status": "normal",
+ "reasons": [],
+ "rates": {
+  "rate_candidates": {
+   "value": 141.27,
+   "baseline_median": 158.73000000000002,
+   "z": -1.5
+  },
+  "rate_stories": {
+   "value": 17.44,
+   "baseline_median": 19.095,
+   "z": -0.5
+  },
+  "rate_evictions": {
+   "value": 6.21,
+   "baseline_median": 6.04,
+   "z": 0.1
+  }
+ },
+ "measures": {
+  "date": "2026-12-16",
+  "candidates": 478,
+  "stories": 59,
+  "eviction_stories": 21,
+  "gkg_articles": 338364,
+  "rate_candidates": 141.27,
+  "rate_stories": 17.44,
+  "rate_evictions": 6.21,
+  "top_source": "ghanamma.com",
+  "top_source_candidates": 23,
+  "top_source_share": 0.048,
+  "top_title": "ama kills over 1 700 rats in accra markets ahead of christmas",
+  "top_title_records": 11,
+  "max_stories_per_title": 1,
+  "top_place": "Mumbai, Maharashtra, India",
+  "top_place_stories": 2,
+  "sources_of_kept": 67,
+  "effective_sources_of_kept": 57.6,
+  "languages_of_kept": 10,
+  "countries_of_kept": 21,
+  "files_missing_share": 0.0,
+  "unclassified_share": 0.0
+ },
+ "baseline_days": [
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-05",
+  "2026-12-06",
+  "2026-12-07",
+  "2026-12-08",
+  "2026-12-09",
+  "2026-12-10",
+  "2026-12-11",
+  "2026-12-12",
+  "2026-12-14",
+  "2026-12-15"
+ ]
+}
