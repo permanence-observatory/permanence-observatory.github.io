@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-17",
+ "status": "normal",
+ "reasons": [],
+ "rates": {
+  "rate_candidates": {
+   "value": 159.11,
+   "baseline_median": 157.72500000000002,
+   "z": 0.1
+  },
+  "rate_stories": {
+   "value": 24.73,
+   "baseline_median": 18.450000000000003,
+   "z": 3.0
+  },
+  "rate_evictions": {
+   "value": 8.34,
+   "baseline_median": 6.04,
+   "z": 1.2
+  }
+ },
+ "measures": {
+  "date": "2026-12-17",
+  "candidates": 534,
+  "stories": 83,
+  "eviction_stories": 28,
+  "gkg_articles": 335620,
+  "rate_candidates": 159.11,
+  "rate_stories": 24.73,
+  "rate_evictions": 8.34,
+  "top_source": "globo.com",
+  "top_source_candidates": 10,
+  "top_source_share": 0.019,
+  "top_title": "the quixotic dreams of subcomandante marcos the mexican revolutionary who tried to infuse guerrilla warfare with literar",
+  "top_title_records": 7,
+  "max_stories_per_title": 1,
+  "top_place": "Delhi, India",
+  "top_place_stories": 4,
+  "sources_of_kept": 93,
+  "effective_sources_of_kept": 69.8,
+  "languages_of_kept": 12,
+  "countries_of_kept": 25,
+  "files_missing_share": 0.0,
+  "unclassified_share": 0.0
+ },
+ "baseline_days": [
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-05",
+  "2026-12-06",
+  "2026-12-07",
+  "2026-12-08",
+  "2026-12-09",
+  "2026-12-10",
+  "2026-12-11",
+  "2026-12-12",
+  "2026-12-14",
+  "2026-12-15",
+  "2026-12-16"
+ ]
+}
