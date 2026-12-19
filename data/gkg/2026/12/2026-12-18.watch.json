@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-18",
+ "status": "normal",
+ "reasons": [],
+ "rates": {
+  "rate_candidates": {
+   "value": 151.65,
+   "baseline_median": 157.72500000000002,
+   "z": -0.6
+  },
+  "rate_stories": {
+   "value": 14.47,
+   "baseline_median": 19.095,
+   "z": -1.5
+  },
+  "rate_evictions": {
+   "value": 5.98,
+   "baseline_median": 6.195,
+   "z": -0.1
+  }
+ },
+ "measures": {
+  "date": "2026-12-18",
+  "candidates": 482,
+  "stories": 46,
+  "eviction_stories": 19,
+  "gkg_articles": 317829,
+  "rate_candidates": 151.65,
+  "rate_stories": 14.47,
+  "rate_evictions": 5.98,
+  "top_source": "globo.com",
+  "top_source_candidates": 11,
+  "top_source_share": 0.023,
+  "top_title": "il peggiore campo rom d italia",
+  "top_title_records": 10,
+  "max_stories_per_title": 1,
+  "top_place": "Ankara, Turkey",
+  "top_place_stories": 2,
+  "sources_of_kept": 54,
+  "effective_sources_of_kept": 27.2,
+  "languages_of_kept": 10,
+  "countries_of_kept": 23,
+  "files_missing_share": 0.0,
+  "unclassified_share": 0.0
+ },
+ "baseline_days": [
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-05",
+  "2026-12-06",
+  "2026-12-07",
+  "2026-12-08",
+  "2026-12-09",
+  "2026-12-10",
+  "2026-12-11",
+  "2026-12-12",
+  "2026-12-14",
+  "2026-12-15",
+  "2026-12-16",
+  "2026-12-17"
+ ]
+}
