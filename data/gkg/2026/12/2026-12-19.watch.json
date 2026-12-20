@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-19",
+ "status": "normal",
+ "reasons": [],
+ "rates": {
+  "rate_candidates": {
+   "value": 159.12,
+   "baseline_median": 155.445,
+   "z": 0.6
+  },
+  "rate_stories": {
+   "value": 20.63,
+   "baseline_median": 18.450000000000003,
+   "z": 0.6
+  },
+  "rate_evictions": {
+   "value": 5.89,
+   "baseline_median": 6.08,
+   "z": -0.1
+  }
+ },
+ "measures": {
+  "date": "2026-12-19",
+  "candidates": 324,
+  "stories": 42,
+  "eviction_stories": 12,
+  "gkg_articles": 203622,
+  "rate_candidates": 159.12,
+  "rate_stories": 20.63,
+  "rate_evictions": 5.89,
+  "top_source": "ilpost.it",
+  "top_source_candidates": 6,
+  "top_source_share": 0.019,
+  "top_title": "pakistan karachi s six district hospitals remain in limbo as healthcare worsens",
+  "top_title_records": 12,
+  "max_stories_per_title": 1,
+  "top_place": "Brazil",
+  "top_place_stories": 2,
+  "sources_of_kept": 41,
+  "effective_sources_of_kept": 27.6,
+  "languages_of_kept": 9,
+  "countries_of_kept": 23,
+  "files_missing_share": 0.0,
+  "unclassified_share": 0.0
+ },
+ "baseline_days": [
+  "2026-12-04",
+  "2026-12-05",
+  "2026-12-06",
+  "2026-12-07",
+  "2026-12-08",
+  "2026-12-09",
+  "2026-12-10",
+  "2026-12-11",
+  "2026-12-12",
+  "2026-12-14",
+  "2026-12-15",
+  "2026-12-16",
+  "2026-12-17",
+  "2026-12-18"
+ ]
+}
