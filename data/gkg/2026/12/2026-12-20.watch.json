@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-20",
+ "status": "normal",
+ "reasons": [],
+ "rates": {
+  "rate_candidates": {
+   "value": 176.31,
+   "baseline_median": 155.445,
+   "z": 3.4
+  },
+  "rate_stories": {
+   "value": 20.13,
+   "baseline_median": 18.450000000000003,
+   "z": 0.6
+  },
+  "rate_evictions": {
+   "value": 9.25,
+   "baseline_median": 5.94,
+   "z": 2.4
+  }
+ },
+ "measures": {
+  "date": "2026-12-20",
+  "candidates": 324,
+  "stories": 37,
+  "eviction_stories": 17,
+  "gkg_articles": 183770,
+  "rate_candidates": 176.31,
+  "rate_stories": 20.13,
+  "rate_evictions": 9.25,
+  "top_source": "standardmedia.co.ke",
+  "top_source_candidates": 7,
+  "top_source_share": 0.022,
+  "top_title": "sheikh hasina condemns gopalganj madaripur violence alleges 12 awami league supporters killed",
+  "top_title_records": 12,
+  "max_stories_per_title": 1,
+  "top_place": "Kolkata, West Bengal, India",
+  "top_place_stories": 2,
+  "sources_of_kept": 49,
+  "effective_sources_of_kept": 45.1,
+  "languages_of_kept": 10,
+  "countries_of_kept": 17,
+  "files_missing_share": 0.0,
+  "unclassified_share": 0.0
+ },
+ "baseline_days": [
+  "2026-12-05",
+  "2026-12-06",
+  "2026-12-07",
+  "2026-12-08",
+  "2026-12-09",
+  "2026-12-10",
+  "2026-12-11",
+  "2026-12-12",
+  "2026-12-14",
+  "2026-12-15",
+  "2026-12-16",
+  "2026-12-17",
+  "2026-12-18",
+  "2026-12-19"
+ ]
+}
