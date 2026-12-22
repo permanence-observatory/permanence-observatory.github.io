@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-21",
+ "status": "normal",
+ "reasons": [],
+ "rates": {
+  "rate_candidates": {
+   "value": 206.75,
+   "baseline_median": 155.445,
+   "z": 8.3
+  },
+  "rate_stories": {
+   "value": 18.7,
+   "baseline_median": 18.450000000000003,
+   "z": 0.1
+  },
+  "rate_evictions": {
+   "value": 7.48,
+   "baseline_median": 5.94,
+   "z": 1.1
+  }
+ },
+ "measures": {
+  "date": "2026-12-21",
+  "candidates": 608,
+  "stories": 55,
+  "eviction_stories": 22,
+  "gkg_articles": 294078,
+  "rate_candidates": 206.75,
+  "rate_stories": 18.7,
+  "rate_evictions": 7.48,
+  "top_source": "bdnews24.com",
+  "top_source_candidates": 13,
+  "top_source_share": 0.021,
+  "top_title": "formar a la proxima generacion de lideres en salud como la investigacion las tecnologias emergentes y las habilidades ce",
+  "top_title_records": 29,
+  "max_stories_per_title": 1,
+  "top_place": "Parintins, Amazonas, Brazil",
+  "top_place_stories": 1,
+  "sources_of_kept": 53,
+  "effective_sources_of_kept": 50.6,
+  "languages_of_kept": 13,
+  "countries_of_kept": 26,
+  "files_missing_share": 0.0,
+  "unclassified_share": 0.0
+ },
+ "baseline_days": [
+  "2026-12-06",
+  "2026-12-07",
+  "2026-12-08",
+  "2026-12-09",
+  "2026-12-10",
+  "2026-12-11",
+  "2026-12-12",
+  "2026-12-14",
+  "2026-12-15",
+  "2026-12-16",
+  "2026-12-17",
+  "2026-12-18",
+  "2026-12-19",
+  "2026-12-20"
+ ]
+}
