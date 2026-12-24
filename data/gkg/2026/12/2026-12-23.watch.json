@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-23",
+ "status": "normal",
+ "reasons": [],
+ "rates": {
+  "rate_candidates": {
+   "value": 166.1,
+   "baseline_median": 157.72500000000002,
+   "z": 0.9
+  },
+  "rate_stories": {
+   "value": 20.39,
+   "baseline_median": 18.450000000000003,
+   "z": 0.9
+  },
+  "rate_evictions": {
+   "value": 7.57,
+   "baseline_median": 6.08,
+   "z": 1.0
+  }
+ },
+ "measures": {
+  "date": "2026-12-23",
+  "candidates": 505,
+  "stories": 62,
+  "eviction_stories": 23,
+  "gkg_articles": 304030,
+  "rate_candidates": 166.1,
+  "rate_stories": 20.39,
+  "rate_evictions": 7.57,
+  "top_source": "globo.com",
+  "top_source_candidates": 12,
+  "top_source_share": 0.024,
+  "top_title": "what happened to the love shack in downtown loveland",
+  "top_title_records": 6,
+  "max_stories_per_title": 1,
+  "top_place": "Delhi, India",
+  "top_place_stories": 4,
+  "sources_of_kept": 66,
+  "effective_sources_of_kept": 56.0,
+  "languages_of_kept": 13,
+  "countries_of_kept": 25,
+  "files_missing_share": 0.0,
+  "unclassified_share": 0.0
+ },
+ "baseline_days": [
+  "2026-12-07",
+  "2026-12-08",
+  "2026-12-09",
+  "2026-12-10",
+  "2026-12-11",
+  "2026-12-12",
+  "2026-12-14",
+  "2026-12-15",
+  "2026-12-16",
+  "2026-12-17",
+  "2026-12-18",
+  "2026-12-19",
+  "2026-12-20",
+  "2026-12-21"
+ ]
+}
