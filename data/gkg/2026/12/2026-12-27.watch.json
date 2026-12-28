@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-27",
+ "status": "normal",
+ "reasons": [],
+ "rates": {
+  "rate_candidates": {
+   "value": 213.06,
+   "baseline_median": 161.835,
+   "z": 3.3
+  },
+  "rate_stories": {
+   "value": 24.89,
+   "baseline_median": 18.615000000000002,
+   "z": 2.4
+  },
+  "rate_evictions": {
+   "value": 7.28,
+   "baseline_median": 6.08,
+   "z": 0.9
+  }
+ },
+ "measures": {
+  "date": "2026-12-27",
+  "candidates": 351,
+  "stories": 41,
+  "eviction_stories": 12,
+  "gkg_articles": 164739,
+  "rate_candidates": 213.06,
+  "rate_stories": 24.89,
+  "rate_evictions": 7.28,
+  "top_source": "ig.com.br",
+  "top_source_candidates": 10,
+  "top_source_share": 0.028,
+  "top_title": "heavy rains leave thousands homeless in congo s capital kinshasa",
+  "top_title_records": 26,
+  "max_stories_per_title": 1,
+  "top_place": "Kinshasa, Democratic Republic Of The Congo",
+  "top_place_stories": 1,
+  "sources_of_kept": 69,
+  "effective_sources_of_kept": 51.6,
+  "languages_of_kept": 9,
+  "countries_of_kept": 20,
+  "files_missing_share": 0.0,
+  "unclassified_share": 0.0
+ },
+ "baseline_days": [
+  "2026-12-11",
+  "2026-12-12",
+  "2026-12-14",
+  "2026-12-15",
+  "2026-12-16",
+  "2026-12-17",
+  "2026-12-18",
+  "2026-12-19",
+  "2026-12-20",
+  "2026-12-21",
+  "2026-12-23",
+  "2026-12-24",
+  "2026-12-25",
+  "2026-12-26"
+ ]
+}
