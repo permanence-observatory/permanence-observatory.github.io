@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-28",
+ "status": "normal",
+ "reasons": [],
+ "rates": {
+  "rate_candidates": {
+   "value": 188.68,
+   "baseline_median": 165.325,
+   "z": 1.1
+  },
+  "rate_stories": {
+   "value": 27.12,
+   "baseline_median": 19.415,
+   "z": 2.2
+  },
+  "rate_evictions": {
+   "value": 6.49,
+   "baseline_median": 6.095000000000001,
+   "z": 0.2
+  }
+ },
+ "measures": {
+  "date": "2026-12-28",
+  "candidates": 494,
+  "stories": 71,
+  "eviction_stories": 17,
+  "gkg_articles": 261814,
+  "rate_candidates": 188.68,
+  "rate_stories": 27.12,
+  "rate_evictions": 6.49,
+  "top_source": "globo.com",
+  "top_source_candidates": 14,
+  "top_source_share": 0.028,
+  "top_title": "a violent eviction in a trendy mexico city neighborhood leaves families homeless for the holidays",
+  "top_title_records": 20,
+  "max_stories_per_title": 1,
+  "top_place": "Kinshasa, Democratic Republic Of The Congo",
+  "top_place_stories": 3,
+  "sources_of_kept": 97,
+  "effective_sources_of_kept": 86.2,
+  "languages_of_kept": 12,
+  "countries_of_kept": 30,
+  "files_missing_share": 0.0,
+  "unclassified_share": 0.006
+ },
+ "baseline_days": [
+  "2026-12-12",
+  "2026-12-14",
+  "2026-12-15",
+  "2026-12-16",
+  "2026-12-17",
+  "2026-12-18",
+  "2026-12-19",
+  "2026-12-20",
+  "2026-12-21",
+  "2026-12-23",
+  "2026-12-24",
+  "2026-12-25",
+  "2026-12-26",
+  "2026-12-27"
+ ]
+}
