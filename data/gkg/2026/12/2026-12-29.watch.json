@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-29",
+ "status": "normal",
+ "reasons": [],
+ "rates": {
+  "rate_candidates": {
+   "value": 175.68,
+   "baseline_median": 171.20499999999998,
+   "z": 0.2
+  },
+  "rate_stories": {
+   "value": 15.78,
+   "baseline_median": 20.259999999999998,
+   "z": -1.0
+  },
+  "rate_evictions": {
+   "value": 5.38,
+   "baseline_median": 6.345000000000001,
+   "z": -0.6
+  }
+ },
+ "measures": {
+  "date": "2026-12-29",
+  "candidates": 490,
+  "stories": 44,
+  "eviction_stories": 15,
+  "gkg_articles": 278912,
+  "rate_candidates": 175.68,
+  "rate_stories": 15.78,
+  "rate_evictions": 5.38,
+  "top_source": "globo.com",
+  "top_source_candidates": 19,
+  "top_source_share": 0.039,
+  "top_title": "mahmudullah mushfiqur rahim fined 50 per cent match fees for separate code of conduct breaches",
+  "top_title_records": 4,
+  "max_stories_per_title": 1,
+  "top_place": "Raipur, Chhattisgarh, India",
+  "top_place_stories": 2,
+  "sources_of_kept": 52,
+  "effective_sources_of_kept": 49.6,
+  "languages_of_kept": 10,
+  "countries_of_kept": 18,
+  "files_missing_share": 0.0,
+  "unclassified_share": 0.0
+ },
+ "baseline_days": [
+  "2026-12-14",
+  "2026-12-15",
+  "2026-12-16",
+  "2026-12-17",
+  "2026-12-18",
+  "2026-12-19",
+  "2026-12-20",
+  "2026-12-21",
+  "2026-12-23",
+  "2026-12-24",
+  "2026-12-25",
+  "2026-12-26",
+  "2026-12-27",
+  "2026-12-28"
+ ]
+}
