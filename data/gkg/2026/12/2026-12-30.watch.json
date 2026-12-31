@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-30",
+ "status": "normal",
+ "reasons": [],
+ "rates": {
+  "rate_candidates": {
+   "value": 148.97,
+   "baseline_median": 175.995,
+   "z": -0.9
+  },
+  "rate_stories": {
+   "value": 16.2,
+   "baseline_median": 20.259999999999998,
+   "z": -0.8
+  },
+  "rate_evictions": {
+   "value": 4.93,
+   "baseline_median": 6.345000000000001,
+   "z": -1.0
+  }
+ },
+ "measures": {
+  "date": "2026-12-30",
+  "candidates": 423,
+  "stories": 46,
+  "eviction_stories": 14,
+  "gkg_articles": 283953,
+  "rate_candidates": 148.97,
+  "rate_stories": 16.2,
+  "rate_evictions": 4.93,
+  "top_source": "globo.com",
+  "top_source_candidates": 7,
+  "top_source_share": 0.017,
+  "top_title": "la tarifa regulada del gas subira un 8 5 en enero y hasta un 14 5 para las comunidades de vecinos",
+  "top_title_records": 9,
+  "max_stories_per_title": 1,
+  "top_place": "San Francisco, California, United States",
+  "top_place_stories": 2,
+  "sources_of_kept": 49,
+  "effective_sources_of_kept": 47.3,
+  "languages_of_kept": 9,
+  "countries_of_kept": 25,
+  "files_missing_share": 0.0,
+  "unclassified_share": 0.0
+ },
+ "baseline_days": [
+  "2026-12-15",
+  "2026-12-16",
+  "2026-12-17",
+  "2026-12-18",
+  "2026-12-19",
+  "2026-12-20",
+  "2026-12-21",
+  "2026-12-23",
+  "2026-12-24",
+  "2026-12-25",
+  "2026-12-26",
+  "2026-12-27",
+  "2026-12-28",
+  "2026-12-29"
+ ]
+}
