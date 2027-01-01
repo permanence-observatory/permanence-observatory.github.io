@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-31",
+ "status": "normal",
+ "reasons": [],
+ "rates": {
+  "rate_candidates": {
+   "value": 159.29,
+   "baseline_median": 175.995,
+   "z": -0.5
+  },
+  "rate_stories": {
+   "value": 18.64,
+   "baseline_median": 20.259999999999998,
+   "z": -0.3
+  },
+  "rate_evictions": {
+   "value": 6.08,
+   "baseline_median": 6.345000000000001,
+   "z": -0.2
+  }
+ },
+ "measures": {
+  "date": "2026-12-31",
+  "candidates": 393,
+  "stories": 46,
+  "eviction_stories": 15,
+  "gkg_articles": 246724,
+  "rate_candidates": 159.29,
+  "rate_stories": 18.64,
+  "rate_evictions": 6.08,
+  "top_source": "globo.com",
+  "top_source_candidates": 12,
+  "top_source_share": 0.031,
+  "top_title": "polarfest in ontario s selwyn township has fireworks",
+  "top_title_records": 13,
+  "max_stories_per_title": 1,
+  "top_place": "Cuba",
+  "top_place_stories": 2,
+  "sources_of_kept": 43,
+  "effective_sources_of_kept": 34.7,
+  "languages_of_kept": 9,
+  "countries_of_kept": 22,
+  "files_missing_share": 0.0,
+  "unclassified_share": 0.0
+ },
+ "baseline_days": [
+  "2026-12-16",
+  "2026-12-17",
+  "2026-12-18",
+  "2026-12-19",
+  "2026-12-20",
+  "2026-12-21",
+  "2026-12-23",
+  "2026-12-24",
+  "2026-12-25",
+  "2026-12-26",
+  "2026-12-27",
+  "2026-12-28",
+  "2026-12-29",
+  "2026-12-30"
+ ]
+}
