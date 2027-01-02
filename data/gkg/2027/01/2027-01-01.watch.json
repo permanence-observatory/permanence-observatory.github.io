@@ -1,0 +1,62 @@
+{
+ "date": "2027-01-01",
+ "status": "normal",
+ "reasons": [],
+ "rates": {
+  "rate_candidates": {
+   "value": 202.17,
+   "baseline_median": 175.995,
+   "z": 1.0
+  },
+  "rate_stories": {
+   "value": 19.84,
+   "baseline_median": 20.259999999999998,
+   "z": -0.1
+  },
+  "rate_evictions": {
+   "value": 3.75,
+   "baseline_median": 6.28,
+   "z": -1.8
+  }
+ },
+ "measures": {
+  "date": "2027-01-01",
+  "candidates": 377,
+  "stories": 37,
+  "eviction_stories": 7,
+  "gkg_articles": 186477,
+  "rate_candidates": 202.17,
+  "rate_stories": 19.84,
+  "rate_evictions": 3.75,
+  "top_source": "ghanamma.com",
+  "top_source_candidates": 69,
+  "top_source_share": 0.183,
+  "top_title": "make 2027 a year of decisive action against galamsey bishop liwangol",
+  "top_title_records": 34,
+  "max_stories_per_title": 1,
+  "top_place": "Dobsonville, Gauteng, South Africa",
+  "top_place_stories": 2,
+  "sources_of_kept": 39,
+  "effective_sources_of_kept": 34.9,
+  "languages_of_kept": 9,
+  "countries_of_kept": 20,
+  "files_missing_share": 0.0,
+  "unclassified_share": 0.0
+ },
+ "baseline_days": [
+  "2026-12-17",
+  "2026-12-18",
+  "2026-12-19",
+  "2026-12-20",
+  "2026-12-21",
+  "2026-12-23",
+  "2026-12-24",
+  "2026-12-25",
+  "2026-12-26",
+  "2026-12-27",
+  "2026-12-28",
+  "2026-12-29",
+  "2026-12-30",
+  "2026-12-31"
+ ]
+}
